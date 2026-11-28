@@ -229,6 +229,7 @@ RUN
   python NewU.S..py --hybrid         democracy refined + the PSS progress test
   python NewU.S..py --china          the China benchmark -- multitudes, measured
   python NewU.S..py --debt           the national debt: three payoff scenarios
+  python NewU.S..py --money          the money ledger: the claim priced, the discipline proven
   python NewU.S..py --downfalls      every prior failure mode, its live counter
   python NewU.S..py --guards         counter-corruption: watching the watchmen
   python NewU.S..py --martial        martial law: no immunity, aggravated reprimand
@@ -251,6 +252,8 @@ RUN
   python NewU.S..py --sensitivity    which assumptions actually matter
   python NewU.S..py --selftest       verify every derivation
   python NewU.S..py --export-json PATH  the full solved state, machine-readable
+  python NewU.S..py --export-docs PATH  every view rendered into one reference .md
+  python NewU.S..py --charts         the design vs today's America, drawn as PNGs
   python NewU.S..py --all            every report, in order
   python NewU.S..py --gui            launch the window of tabs alongside reports
   python NewU.S..py --no-gui         terminal only -- suppress the window
@@ -2202,6 +2205,7 @@ class Freedom:
     index: float
     components: Dict[str, float]
     baseline_index: float
+    baseline_components: Dict[str, float]
 
 
 def compute_freedom(tim: TimeLedger, floor: NeedsFloor,
@@ -2264,7 +2268,8 @@ def compute_freedom(tim: TimeLedger, floor: NeedsFloor,
     for v in base_comp.values():
         bprod *= max(1e-9, v)
     baseline = bprod ** (1.0 / len(base_comp))
-    return Freedom(index=idx, components=comp, baseline_index=baseline)
+    return Freedom(index=idx, components=comp, baseline_index=baseline,
+                   baseline_components=base_comp)
 
 
 @dataclass
@@ -4884,6 +4889,25 @@ def print_glossary(state: NUSState) -> None:
     print(f"   conservative    the same number with the soft gains cut")
     print(f"                   net             out: {usd(nv.net_conservative_usd)}/yr. Always")
     print(f"                   printed alongside the full net.")
+    print(f"   money           a claim on other people's production. The")
+    print(f"                   model prices the production, never the claim.")
+    print(f"   fiat            claims enforced rather than redeemable --")
+    print(f"                   valid where the claim cannot be refused.")
+    print(f"   debt            a claim on future production. A recycled")
+    print(f"                   dollar settles a claim; it produces nothing.")
+    print(f"   GDP             claims moved, counted as produced. A meal")
+    print(f"                   cooked becomes a meal purchased and GDP rises:")
+    print(f"                   movement scored as production. The model")
+    print(f"                   separates transfers from production.")
+    print(f"   claim-chain     a claim priced by the next claim, not by")
+    print(f"                   production redeemed -- mined crypto, the")
+    print(f"                   secondary ticker: the power bill handed along.")
+    print(f"   market cap      last marginal price x every share, as if all")
+    print(f"                   could sell at once. An extrapolation nobody")
+    print(f"                   could collect -- a claim-chain figure.")
+    print(f"   self-provision  doing for yourself instead of renting it")
+    print(f"                   back. Needing less money counts as a gain:")
+    print(f"                   {usd(state.autonomy.relief_usd)}/yr booked here.")
     print()
     _sub("THE PEOPLE WORDS")
     print(f"   submission      the share of the needs-basket priced past")
@@ -4905,8 +4929,9 @@ def print_glossary(state: NUSState) -> None:
     print(f"   siphon          the attention harvest -- hours farmed and")
     print(f"                   sold back. {usd(state.attention.total_drag_usd)}/yr.")
     print(f"   stake /         public ownership paying dividends through")
-    print(f"   universal share the Treasury: {usd(sv.dividends_usd + sv.universal_dividends_usd)}/yr,")
-    print(f"                   ~{usd((sv.dividends_usd + sv.universal_dividends_usd)/NATION['households'])}/household.")
+    print(f"   universal share the Treasury: {usd(sv.dividends_usd)}/yr (the")
+    print(f"                   universal SUBSUMES the charter -- never added:")
+    print(f"                   ~{usd(sv.dividends_usd/NATION['households'])}/household).")
     print(f"   Life Vote       the scheduled direct say -- real sessions,")
     print(f"                   real recall.")
     print()
@@ -4945,6 +4970,321 @@ def print_glossary(state: NUSState) -> None:
     print(f"   derived         a number computed from stated inputs --")
     print(f"                   nothing else is trusted.")
     print()
+
+
+def print_money(state: NUSState) -> None:
+    """The Money Ledger -- what money is, what it claims, and what it
+    produces. The ON MONEY doctrine from the charter, rendered live:
+    the claim defined, the six warps of claim-behavior each priced off
+    this state, the claim-chain (mined crypto, the ticker) set against
+    the model's discipline, fiat as receipt not engine, and then the
+    receipts -- the arithmetic identities that prove the discipline on
+    this run, not just state it."""
+    st, nv, fl = state, state.national, state.floor
+    tim, attn, auto = state.time, state.attention, state.autonomy
+    sv, d = state.sovereign, state.debt
+    transfers_cut = fl.wedge_recovered_usd + auto.transfer_usd
+    face_value = sv.stake_value_usd + sv.universal_stake_value_usd
+    _head("THE MONEY LEDGER -- what money is, what it claims, what it produces")
+    _plain_named("Money")
+
+    _sub("1. WHAT MONEY IS -- a claim on production, priced")
+    _kv("money, defined", "a claim on other people's production",
+        "the model prices the production, never the claim")
+    _kv("its validity", "refusability",
+        "gold-backed: refuse into metal. unbacked: enforced -- tax "
+        "obligation, legal tender, the strength behind the issuer")
+    _kv("what is priced instead", "real resources",
+        f"{usd(tim.citizen_time_usd)} of imposed hours at the wage they "
+        f"could have sold; the basket at {usd(fl.at_cost_pc)}/person "
+        f"cost, not {usd(fl.market_pc)} market")
+    _kv("cash flow is not", "economic health",
+        f"a service rented back adds to GDP and subtracts from wealth -- "
+        f"self-provision relief {usd(auto.relief_usd)}/yr is a recovery "
+        f"channel; needing less money is a gain, not a data error")
+
+    _sub("2. THE SIX WARPS -- how claim-behavior negates the production "
+         "it only claims")
+    _kv("1. flow celebrated,", "substance ignored",
+        f"a meal cooked becomes a meal purchased and GDP rises -- "
+        f"movement scored as production. This ledger cuts the transfers: "
+        f"{usd(transfers_cut)}/yr held out of the conservative net")
+    _kv("2. claims outrun", "production",
+        f"debt {usd(d.principal_usd)} vs claims on it; the gap closes by "
+        f"dilution (the tax nobody passes) or default (the loss nobody "
+        f"chose). The Debt Ledger retires principal with recovered "
+        f"production -- payoff yr {d.dedicated_payoff_yr}")
+    _kv("3. extraction priced as", "production",
+        f"wedge {usd(fl.wedge_total_usd)} + siphon "
+        f"{usd(attn.total_drag_usd)} + capture rent "
+        f"{usd(BETRAYAL['capture_rent_usd'])} -- claim-transfers booked "
+        f"as commerce. This model is the accounting that separates them")
+    _kv("4. compelled labor", "misallocated",
+        f"{tim.citizen_hours_yr/1e9:.2f}B hrs/yr imposed produces nothing "
+        f"for the person who did it -- the economy burning its one real "
+        f"input to feed its bookkeeping")
+    _kv("5. stored claims", "punished",
+        f"savings dilute, so spend now -- the false-need economy is the "
+        f"rational response to claims designed to rot, and the siphon "
+        f"harvests the compulsion: {attn.siphon_hours_yr/1e9:.1f}B "
+        f"engineered hrs/yr")
+    _kv("6. claims cluster", "and filter",
+        f"prices where claims pooled rise past refusal -- the town too "
+        f"rich for people is a filter, not an improvement. Rent priced "
+        f"above refusal is indistinguishable from debt: submission "
+        f"{fl.submission_baseline:.2f} today")
+
+    _sub("3. CLAIMS PRICED BY CLAIMS -- the power bill handed along")
+    _kv("mined crypto", "a power bill denominated",
+        "mining spends real production to mint a claim; the spend is "
+        "sunk, not backing. A sale hands the seller's unpaid bill to "
+        "the buyer -- the whole cap is an aggregate bill nobody wants "
+        "to absorb. A scarce claim on nothing is a claim on nothing")
+    _kv("the ticker", "the same shape, better manners",
+        "a share bought pays the previous holder, not the company; "
+        "price is set at the margin and market cap = last price x "
+        "shares is an extrapolation nobody could collect")
+    _kv("the redemption channel", "the only honest tie",
+        "dividends and buybacks paid out of production, and primary "
+        "issuance that actually funds -- everything between is the "
+        "power bill handed along")
+    _kv("THIS MODEL'S DISCIPLINE", "booked, live",
+        f"a claim redeemed from production is gain; a claim recycled "
+        f"higher is nothing -- face value {usd(face_value)} reported, "
+        f"NEVER booked; dividends {usd(sv.dividends_usd)}/yr booked "
+        f"where they are real (the Treasury capture), not in the "
+        f"recovery; dilution {usd(sv.dilution_drag_usd)}/yr priced "
+        f"inside the cost")
+
+    _sub("4. FIAT IS THE RECEIPT, NOT THE ENGINE")
+    _kv("success is made of", "production + refusal",
+        f"currencies die while the farms still stand; no printer has "
+        f"produced a meal. Fiat denominates and allocates claims -- "
+        f"seigniorage, debt, stimulus; it does not produce")
+    _kv("the engine, live", "real terms",
+        f"{tim.hours_recovered/1e9:.2f}B hrs/yr returned, the basket at "
+        f"cost, refusal restored (submission {fl.submission_baseline:.2f} "
+        f"-> {fl.submission_index:.2f}, downtrade "
+        f"{fl.downtrade_baseline:.3f} -> {fl.downtrade_index:.3f})")
+    _kv("the dollars are", "the receipt",
+        f"dividends {usd(sv.dividends_usd)}/yr paid out of recovered "
+        f"production -- not claims printed against it")
+
+    _sub("5. THE RECEIPTS -- the discipline as arithmetic, this run")
+    _kv("transfers cut from the net", usd(transfers_cut) + "/yr",
+        f"wedge recovered {usd(fl.wedge_recovered_usd)} + relief's "
+        f"wedge-share {usd(auto.transfer_usd)} -- exactly the gap "
+        f"between net {usd(nv.net_usd)} and conservative "
+        f"{usd(nv.net_conservative_usd)}")
+    _kv("face value booked in the net", "$0",
+        f"the {usd(face_value)} of public stake is reported above and "
+        f"absent from the recovery -- a transfer is not a gain")
+    _kv("dividends where they are real", usd(sv.dividends_usd) + "/yr",
+        f"inside the Treasury capture {usd(d.treasury_capture_usd)}, "
+        f"absent from the recovery {usd(nv.recovered_total_usd)} -- "
+        f"the yield on a transfer is Treasury revenue, not national "
+        f"gain")
+    _kv("a recycled claim produces", "nothing",
+        f"the same dollar settling the same debt twice settles a claim; "
+        f"the Ledger applies {usd(d.dedicated_apply_y1_usd)}/yr of real "
+        f"capture to principal -- payoff yr {d.dedicated_payoff_yr}, "
+        f"no dollar counted twice")
+
+
+# =============================================================================
+# THE PICTURE SUITE -- the design rated against today's America, in PNGs
+# =============================================================================
+
+def print_charts(state: NUSState, outdir: str = "charts") -> None:
+    """The design vs. today's America, drawn: six PNGs, one per question a
+    citizen asks -- is it better (scorecard), does the money close
+    (waterfall), is life better (quality of life + fairness), is it freer
+    (nine components vs baseline), does it prosper (debt paths), does it
+    hold (the decade). matplotlib Agg -- renders with no display."""
+    import os as _os
+    try:
+        import matplotlib
+        matplotlib.use("Agg")
+        import matplotlib.pyplot as plt
+    except ImportError:
+        print("   [charts] matplotlib not installed -- the numbers stand; "
+              "pip install matplotlib to draw them")
+        return
+    _os.makedirs(outdir, exist_ok=True)
+
+    nv, fl, fr = state.national, state.floor, state.freedom
+    d, sv, eq = state.debt, state.sovereign, state.equity
+    NOW, NEW = "#b0483c", "#2e7d5b"
+    plt.rcParams.update({"figure.facecolor": "white", "axes.edgecolor": "#444",
+                         "axes.labelcolor": "#222", "xtick.color": "#222",
+                         "ytick.color": "#222", "font.size": 9})
+    made = []
+
+    def save(fig, name, note):
+        fig.savefig(f"{outdir}/{name}", dpi=150, bbox_inches="tight")
+        plt.close(fig)
+        made.append(f"{outdir}/{name}")
+        print(f"   wrote {outdir}/{name}   {note}")
+
+    def barpair(ax, labels, today, design, better="higher"):
+        x = range(len(labels)); w = 0.38
+        ax.bar([i - w/2 for i in x], today, w, color=NOW,
+               label="TODAY (current order)")
+        ax.bar([i + w/2 for i in x], design, w, color=NEW,
+               label="THIS DESIGN")
+        for i, (t, n) in enumerate(zip(today, design)):
+            ax.text(i - w/2, t, f"{t:.2f}", ha="center", va="bottom",
+                    fontsize=8)
+            ax.text(i + w/2, n, f"{n:.2f}", ha="center", va="bottom",
+                    fontsize=8)
+        ax.set_xticks(list(x)); ax.set_xticklabels(labels)
+        ax.legend(frameon=False, fontsize=8)
+
+    # ---- 1. THE SCORECARD -------------------------------------------------
+    fig, ax = plt.subplots(figsize=(9, 4.6))
+    labels = ["freedom index", "submission index\n(needs past refusal)",
+              "downtrade index\n(wedge share of income)"]
+    barpair(ax, labels,
+            [fr.baseline_index, fl.submission_baseline,
+             fl.downtrade_baseline],
+            [fr.index, fl.submission_index, fl.downtrade_index])
+    ax.set_title("THE SCORECARD -- today's America vs this design\n"
+                 "(freedom: higher is better -- submission and downtrade: "
+                 "lower is better)", fontsize=10)
+    ax.set_ylim(0, 1.0)
+    save(fig, "01_scorecard.png",
+         f"freedom {fr.baseline_index:.2f}->{fr.index:.2f}, "
+         f"submission {fl.submission_baseline:.2f}->{fl.submission_index:.2f}")
+
+    # ---- 2. THE MONEY LOOP ------------------------------------------------
+    fig, ax = plt.subplots(figsize=(9, 4.6))
+    stages = ["TODAY\nannual drag", "recovered", "reform cost", "NET\n(this design)"]
+    vals = [-nv.drag_total_usd, nv.recovered_total_usd,
+            -nv.cost_total_usd, nv.net_usd]
+    cols = [NOW, NEW, "#c07830", NEW]
+    bars = ax.bar(stages, [v/1e12 for v in vals], color=cols, width=0.55)
+    for b, v in zip(bars, vals):
+        ax.text(b.get_x() + b.get_width()/2, v/1e12,
+                f"${v/1e12:+.2f}T", ha="center",
+                va="bottom" if v >= 0 else "top", fontsize=9)
+    ax.axhline(nv.net_conservative_usd/1e12, color="#555", ls="--", lw=1)
+    ax.text(3.4, nv.net_conservative_usd/1e12 + 0.05,
+            f"conservative net {usd(nv.net_conservative_usd)}",
+            fontsize=8, ha="right")
+    ax.axhline(0, color="#333", lw=0.8)
+    ax.set_ylabel("$ trillions per year")
+    ax.set_title("THE MONEY LOOP -- what the current order costs vs "
+                 "what this design returns", fontsize=10)
+    save(fig, "02_money.png",
+         f"-{usd(nv.drag_total_usd)} drag -> +{usd(nv.net_usd)} net")
+
+    # ---- 3. QUALITY OF LIFE + FAIRNESS ------------------------------------
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(10, 4.4))
+    hh = NATION["households"]
+    items = ["prosperity dividend\n(per household)",
+             "Treasury dividends\n(per household)",
+             "bottom-40 lift\n(per covered household)",
+             "self-provision\n(per captured person)"]
+    gains = [nv.net_usd/hh, sv.dividends_usd/hh, eq.bottom_lift_hh_usd,
+             state.autonomy.relief_pc_usd]
+    b1 = ax1.bar(items, [g/1e3 for g in gains], color=NEW, width=0.55)
+    for b, g in zip(b1, gains):
+        ax1.text(b.get_x() + b.get_width()/2, g/1e3,
+                 f"${g/1e3:,.1f}K", ha="center", va="bottom", fontsize=9)
+    ax1.set_ylabel("$ thousands per year")
+    ax1.set_title("THE HOUSEHOLD GAIN", fontsize=10)
+    hrs_today = state.time.citizen_hours_yr / NATION["adults"]
+    hrs_after = (state.time.citizen_hours_yr
+                 - state.time.hours_recovered) / NATION["adults"]
+    barpair(ax2, ["imposed hours\nper adult/yr"], [hrs_today], [hrs_after])
+    ax2.set_title("THE TIME BACK", fontsize=10)
+    ax2.set_ylabel("hours per adult per year")
+    fig.suptitle("QUALITY OF LIFE AND FAIRNESS -- income gained, "
+                 "hours returned", fontsize=10)
+    fig.tight_layout()
+    save(fig, "03_life.png",
+         f"bottom-40 +{usd(eq.bottom_lift_hh_usd)}/hh, "
+         f"{hrs_today:.0f}->{hrs_after:.0f} hr/adult")
+
+    # ---- 4. FREEDOM, COMPONENT BY COMPONENT -------------------------------
+    comp_names = ["consent\ndefault", "prohibition\nharm-test",
+                  "time", "needs", "voice", "equal\nrules",
+                  "attention", "martial", "privacy"]
+    ck = list(fr.components.keys())
+    today_c = [fr.baseline_components[k] for k in ck]
+    design_c = [fr.components[k] for k in ck]
+    fig, ax = plt.subplots(figsize=(10, 4.6))
+    x = range(len(ck)); w = 0.38
+    ax.bar([i - w/2 for i in x], today_c, w, color=NOW, label="TODAY")
+    ax.bar([i + w/2 for i in x], design_c, w, color=NEW, label="THIS DESIGN")
+    ax.set_xticks(list(x)); ax.set_xticklabels(comp_names)
+    ax.set_ylim(0, 1.05); ax.set_ylabel("component score (0-1)")
+    ax.set_title("FREEDOM, COMPONENT BY COMPONENT -- geometric mean: "
+                 f"{fr.baseline_index:.2f} today -> {fr.index:.2f} "
+                 "(a zero anywhere fails the whole)", fontsize=10)
+    ax.legend(frameon=False)
+    save(fig, "04_freedom.png", "all nine components over baseline")
+
+    # ---- 5. THE DEBT PATHS ------------------------------------------------
+    dd = DEBT
+    def _gdp_at(yr):
+        return (NATION["gdp_usd"] * (1 + dd["baseline_gdp_growth"]) ** yr
+                + nv.net_usd * min(1.0, yr / dd["adoption_yr"]))
+    yrs = list(range(0, 31))
+    base_path = [(dd["principal_usd"] + dd["baseline_deficit_usd"] * yr)
+                 / _gdp_at(yr) for yr in yrs]
+    debt_left = dd["principal_usd"]
+    ledger_path = []
+    for yr in yrs:
+        if yr > 0:
+            debt_left = max(0.0, debt_left - (d.treasury_capture_usd
+                            + dd["avg_interest"] * (dd["principal_usd"]
+                                                    - debt_left)))
+        ledger_path.append(debt_left / _gdp_at(yr))
+    fig, ax = plt.subplots(figsize=(9, 4.6))
+    ax.plot(yrs, [r*100 for r in base_path], color=NOW, lw=2,
+            label="TODAY's path (baseline deficit, no reform)")
+    ax.plot(yrs, [r*100 for r in ledger_path], color=NEW, lw=2,
+            label="THIS DESIGN (Debt Ledger: capture applied to principal)")
+    if d.dedicated_payoff_yr:
+        ax.axvline(d.dedicated_payoff_yr, color=NEW, ls=":", lw=1)
+        ax.text(d.dedicated_payoff_yr + 0.3, 60,
+                f"principal gone: year {d.dedicated_payoff_yr}",
+                fontsize=8, color=NEW)
+    ax.set_xlabel("year"); ax.set_ylabel("debt / GDP (%)")
+    ax.set_title(f"THE DEBT -- ${dd['principal_usd']/1e12:.1f}T today: "
+                 "kept compounding vs retired by recovered production",
+                 fontsize=10)
+    ax.legend(frameon=False, fontsize=8)
+    save(fig, "05_debt.png", f"payoff yr {d.dedicated_payoff_yr}")
+
+    # ---- 6. THE DECADE ----------------------------------------------------
+    dec = simulate_decade()
+    yrs10 = [y.year for y in dec]
+    cum = [y.cumulative_usd / 1e12 for y in dec]
+    free = [y.freedom for y in dec]
+    subm = [y.submission for y in dec]
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(10, 4.4))
+    ax1.fill_between(yrs10, cum, color=NEW, alpha=0.25)
+    ax1.plot(yrs10, cum, color=NEW, lw=2)
+    ax1.set_title(f"THE DECADE -- cumulative net: "
+                  f"${cum[-1]:.2f}T by year 10", fontsize=10)
+    ax1.set_xlabel("year"); ax1.set_ylabel("$ trillions cumulative")
+    ax2.plot(yrs10, free, color=NEW, lw=2, label="freedom index")
+    ax2.plot(yrs10, subm, color=NOW, lw=2, ls="--",
+             label="submission index")
+    ax2.set_title("THE ARC -- freedom rising as refusal returns",
+                  fontsize=10)
+    ax2.set_xlabel("year"); ax2.set_ylim(0, 1.0)
+    ax2.legend(frameon=False, fontsize=8)
+    fig.suptitle("EXPECTED PROGRESS OVER THE FIRST DECADE -- adoption "
+                 "ramp + compounding position", fontsize=10)
+    fig.tight_layout()
+    save(fig, "06_decade.png",
+         f"+${cum[-1]:.2f}T cumulative, freedom ->{free[-1]:.2f}")
+
+    print(f"   {len(made)} charts in {outdir}/ -- the design rated against "
+          f"today's America, drawn")
 
 
 def print_map(state: NUSState) -> None:
@@ -6060,8 +6400,10 @@ def selftest(verbose: bool = True) -> bool:
                          encoding="utf-8").read()
         _ng = open(os.path.join(_here, "newgovernment.md"),
                    encoding="utf-8").read()
+        _ref = open(os.path.join(_here, "REFERENCE.md"),
+                    encoding="utf-8").read()
     except Exception:
-        _readme = _overview = _ng = ""
+        _readme = _overview = _ng = _ref = ""
     check("the docs' plain-language front doors exist",
           "--why" in _readme and "--glossary" in _readme
           and "READ THIS FIRST" in _overview)
@@ -6085,7 +6427,41 @@ def selftest(verbose: bool = True) -> bool:
           and "submission" in bodies["Plain Words"]
           and "break-flag" in bodies["Plain Words"]
           and "downfall" in bodies["Plain Words"]
+          and "self-provision" in bodies["Plain Words"]
+          and "fiat" in bodies["Plain Words"]
+          and "GDP" in bodies["Plain Words"]
+          and "claim-chain" in bodies["Plain Words"]
+          and "market cap" in bodies["Plain Words"]
           and "VOID" in bodies["Plain Words"])
+    check("the money ledger renders the doctrine live",
+          "Money" in bodies
+          and "claim on other people" in bodies["Money"]
+          and "power bill" in bodies["Money"]
+          and "face value" in bodies["Money"]
+          and "THE RECEIPTS" in bodies["Money"]
+          and usd(st.sovereign.stake_value_usd
+                  + st.sovereign.universal_stake_value_usd)
+              in bodies["Money"])
+    check("the money discipline is arithmetic, not asserted",
+          abs(nat.net_usd - nat.net_conservative_usd
+              - (fl.wedge_recovered_usd
+                 + st.autonomy.transfer_usd)) < 1.0
+          and abs(nat.recovered_total_usd
+                  - (tim.recovered_usd + acc.recovered_usd
+                     + fl.wedge_recovered_usd + st.attention.recovered_usd
+                     + st.autonomy.relief_usd
+                     + st.sovereign.capture_deterred_usd
+                     + st.sovereign.universal_say_deterred_usd
+                     + st.security.security_deterred_usd
+                     + st.fairness.fairness_recovered_usd
+                     + st.perfection.perfection_recovered_usd
+                     + st.legacy.legacy_recovered_usd)) < 1.0
+          and 0 < st.sovereign.dividends_usd
+          and st.sovereign.dividends_usd
+              <= st.debt.direct_federal_usd + 1.0
+          and st.sovereign.universal_stake_value_usd > 0
+          and st.sovereign.universal_dividends_usd
+              <= st.sovereign.dividends_usd + 1.0)
     check("every UI tab's variables table is populated",
           all(_tab_rows(st, t) for t in tabs
               if t["name"] != "Selftest")
@@ -6161,6 +6537,28 @@ def selftest(verbose: bool = True) -> bool:
           'name="tabs"' in h and "Map" in h and "Phases" in h
           and "MACHINE MAP" in h and st.audit.verdict in h
           and 'class="vars"' in h)
+    check("the UI entry point exists",
+          callable(open_ui) and callable(launch_gui)
+          and callable(render_ui_html))
+    try:
+        import tempfile as _tf
+        with _tf.TemporaryDirectory() as _cd:
+            _cap = io.StringIO()
+            with contextlib.redirect_stdout(_cap):
+                print_charts(st, _cd)
+            _pngs = [f for f in os.listdir(_cd) if f.endswith(".png")]
+            _chart_ok = (len(_pngs) == 6
+                         and all(os.path.getsize(
+                                 os.path.join(_cd, f)) > 10000
+                                 for f in _pngs))
+    except Exception:
+        _chart_ok = False
+    check("the chart suite renders every figure", _chart_ok,
+          want="6 PNGs > 10KB each (matplotlib required)")
+    check("the docs mirror every view the program renders",
+          all(f"## {t['name']}" in _ref for t in tabs),
+          got="REFERENCE.md must cover every tab",
+          want="run --export-docs REFERENCE.md to regenerate")
 
     _total = n_checks + 1  # this check counts itself
     import re as _re
@@ -6206,6 +6604,36 @@ def export_json(state: NUSState, path: str) -> None:
         for dd in DOWNFALLS]
     with open(path, "w") as fh:
         json.dump(d, fh, indent=2)
+    print(f"   wrote {path}")
+
+
+def export_docs(state: NUSState, path: str) -> None:
+    """The complete mirror: every view the program renders -- the report,
+    then its stated inputs with reasons, its solved fields with their
+    derivations, and its break-flags re-solved live -- as one markdown
+    reference. The doctrine is: the .mds contain everything the program
+    knows, so the docs regenerate this file whenever the engine changes."""
+    parts = [
+        "# REFERENCE -- every view, rendered from the solved state",
+        "",
+        "Generated by `python NewU.S..py --export-docs REFERENCE.md`. Each",
+        "section below is one view exactly as the window and terminal render",
+        "it -- report, variables table, live break-flag results. Regenerate",
+        "after any engine change; the selftest checks this file covers",
+        "every view.",
+        "",
+    ]
+    for t in ui_tabs(state):
+        parts += [f"## {t['name']}", "", "```"]
+        if t["name"] == "Selftest":
+            parts.append("This view runs the proof suite itself -- its "
+                         "output is whatever --selftest printed on this "
+                         "run (every derivation, checked live).")
+        else:
+            parts.append(_tab_text(state, t).rstrip())
+        parts += ["```", ""]
+    with open(path, "w", encoding="utf-8") as fh:
+        fh.write("\n".join(parts))
     print(f"   wrote {path}")
 
 
@@ -6382,6 +6810,7 @@ FIELD_WHY = {
     "market_share_gdp": "the market share -- the two sum to 1",
     "freedom_index": "geometric mean of the freedom components",
     "baseline_index": "the freedom index of today's order",
+    "baseline_components": "today's nine scores under the same rubric",
     "progress_multiple": "net per year / the PSS's own progress",
     "gdp_increment_usd": "China's claimed annual increment",
     "increment_pc_usd": "the increment per person",
@@ -6733,12 +7162,12 @@ TAB_BLURB = {
                    "freedom component. The gap is the argument."),
     "Branches":   ("THE GOVERNANCE COST. What it costs to run three "
                    "branches with sunset discipline and an Audit Branch -- "
-                   "and why $127.3B of stated cost is the price of the "
+                   "and why $67.3B of stated cost is the price of the "
                    "counters, not overhead."),
     "Floor":      ("THE NEEDS WEDGE. The at-cost basket vs market prices "
                    "-- $1.33T of annual wedge is the largest drag channel, "
                    "and the margin cap + at-cost provision close it."),
-    "Time":       ("THE TIME DRAG. 29.1B citizen-hours a year lost to "
+    "Time":       ("THE TIME DRAG. 15.9B citizen-hours a year lost to "
                    "compliance and queueing, priced at median wage -- "
                    "the time budget returns most of it."),
     "Vote":       ("THE VOTE. Verified ballots, sunset defaults, and the "
@@ -6754,9 +7183,16 @@ TAB_BLURB = {
     "China":      ("THE CHINA BENCHMARK. Per-capita output and a "
                    "9-component freedom index against a command economy -- "
                    "8.7x per person, 7.7x on freedom."),
-    "Debt":       ("THE DEBT. The $36.4T overhang amortized by the "
+    "Debt":       ("THE DEBT. The $36.2T overhang amortized by the "
                    "Treasury's capture channel -- payoff year 30, safe "
                    "year 14."),
+    "Money":      ("THE MONEY LEDGER. What money is -- a claim on "
+                   "production, valid to the degree it can be refused -- "
+                   "the six warps that make claim-behavior negate the "
+                   "production it claims, the claim-chain (mined crypto, "
+                   "the ticker), fiat as receipt not engine, and the "
+                   "receipts: the discipline verified as arithmetic on "
+                   "this run."),
     "Downfalls":  ("21 FALLEN ORDERS. Every historical failure mode the "
                    "design names, each with the live counter that guards "
                    "it -- all 21 checked against this state."),
@@ -6837,6 +7273,9 @@ WHY_BETTER = {
                    "per person with freedom kept"),
     "Debt":       ("progress claimed while borrowing -> progress "
                    "that retires the overhang"),
+    "Money":      ("money treated as the point -> claims priced by "
+                   "whether they can be refused, and every claim "
+                   "redeemed -- never recycled -- in the books"),
     "Downfalls":  ("21 ways republics have died -> 21 live counters, "
                    "checked every run"),
     "Guards":     ("watchmen nobody watches -> five independent "
@@ -6953,6 +7392,11 @@ def ui_tabs(state: NUSState) -> List[dict]:
              objects=[("china", state.china)]),
         dict(name="Debt", report=lambda: print_debt(state),
              constants=["DEBT"], objects=[("debt", state.debt)]),
+        dict(name="Money", report=lambda: print_money(state),
+             objects=[("national", state.national),
+                      ("floor", state.floor),
+                      ("sovereign", state.sovereign),
+                      ("autonomy", state.autonomy)]),
         dict(name="Downfalls", report=lambda: print_downfalls(state),
              constants=["DOWNFALLS"], objects=[("audit", state.audit)]),
         dict(name="Guards", report=lambda: print_guard(state),
@@ -7290,6 +7734,24 @@ table.vars td:first-child{{color:#79c0ff}}
     return path
 
 
+def open_ui(state: NUSState) -> None:
+    """The default UI path: the tkinter window if a toolkit and display
+    exist, the HTML fallback otherwise. A display failure must never
+    kill the run -- the terminal report already stands."""
+    try:
+        if launch_gui(state):
+            return
+    except Exception:
+        pass
+    try:
+        path = render_ui_html(state)
+        print(f"\n   [ui] no window toolkit/display -- wrote {path} "
+              "(the same views, in a file)")
+    except Exception:
+        print("\n   [ui] no display path available -- "
+              "the terminal report stands")
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(
         prog="NewU.S..py",
@@ -7317,6 +7779,9 @@ def main(argv=None) -> int:
                     help="the attention siphon: engineered compulsion, booked")
     ap.add_argument("--debt", action="store_true",
                     help="the national debt: three payoff scenarios, derived")
+    ap.add_argument("--money", action="store_true",
+                    help="the money ledger: what money claims, what it "
+                         "produces -- the doctrine priced and proven")
     ap.add_argument("--downfalls", action="store_true",
                     help="every prior government failure mode, its live counter")
     ap.add_argument("--guards", action="store_true",
@@ -7363,6 +7828,11 @@ def main(argv=None) -> int:
                     metavar="N", help="uncertainty band (default 10000 runs)")
     ap.add_argument("--selftest", action="store_true", help="verify every derivation")
     ap.add_argument("--export-json", metavar="PATH", default=None)
+    ap.add_argument("--export-docs", metavar="PATH", default=None,
+                    help="every view rendered into one markdown reference")
+    ap.add_argument("--charts", action="store_true",
+                    help="the design rated against today's America -- "
+                         "six PNG charts into charts/")
     ap.add_argument("--all", action="store_true", help="every report, in order")
     ap.add_argument("--gui", action="store_true",
                     help="launch the window of tabs alongside the reports")
@@ -7576,6 +8046,9 @@ def main(argv=None) -> int:
     if a.all or a.debt:
         did = True
         print_debt(state)
+    if a.all or a.money:
+        did = True
+        print_money(state)
     if a.all or a.downfalls:
         did = True
         print_downfalls(state)
@@ -7633,6 +8106,12 @@ def main(argv=None) -> int:
     if a.export_json:
         did = True
         export_json(state, a.export_json)
+    if a.export_docs:
+        did = True
+        export_docs(state, a.export_docs)
+    if a.all or a.charts:
+        did = True
+        print_charts(state)
 
     if did:
         if a.gui and not a.no_gui:

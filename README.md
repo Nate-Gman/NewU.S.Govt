@@ -33,7 +33,7 @@ that returns it, and proves the numbers on every run.
    guard layers multiplying to 1.35% residual risk, martial exemption
    closed.
 6. **The public as owner** — 15% public stake + universal share →
-   $825B/yr of dividends, ~$6,250/household; $754.7B/yr retires the
+   $412.5B/yr of dividends, ~$3,125/household; $754.7B/yr retires the
    debt by year 30.
 
 The loop's result: $3.84T/yr of drag → $1.86T recovered → $102.8B cost
@@ -41,7 +41,16 @@ The loop's result: $3.84T/yr of drag → $1.86T recovered → $102.8B cost
 story: the recovery is value already being produced — hours worked,
 needs paid, attention harvested — returned to the people producing it.
 Restoring refusal re-hardens the demand the nation trades on
-(downtrade index 0.231 → 0.048).
+(downtrade index 0.231 → 0.048). Money itself is only a claim on
+production — valid to the degree the claim can be refused — so the
+model prices real resources (hours, the basket, production), never
+nominal dollars; and needing less money is a gain, not a data error
+(self-provision relief: $181.4B/yr). Claims priced only by claims —
+mined crypto, the secondary ticker — are power bills handed along:
+the model books a claim redeemed out of production, and books a
+recycled claim as nothing. Fiat is the receipt, not the engine — a
+nation prospers on what it produces and whether its people can
+refuse; money is only the accounting of that.
 
 ## Run it
 
@@ -49,7 +58,9 @@ Restoring refusal re-hardens the demand the nation trades on
 python NewU.S..py            # the report + the window of views
 python NewU.S..py --why      # the plain-language case (start here)
 python NewU.S..py --glossary # every term defined, with its live value
-python NewU.S..py --selftest # the program proves itself — 204 checks
+python NewU.S..py --money    # the money ledger: claims priced, discipline proven
+python NewU.S..py --charts   # the design vs today's America — six PNG graphs
+python NewU.S..py --selftest # the program proves itself — 209 checks
 ```
 
 No install beyond Python itself — the window uses tkinter, which ships
@@ -62,7 +73,9 @@ with Python; without a display the same views render to `nus_ui.html`.
 | `NewU.S..py` | The whole engine — every figure derives from stated inputs inside it |
 | `OVERVIEW.md` | The tour — opens with **READ THIS FIRST — In Plain Words** |
 | `newgovernment.md` | The charter — the full reasoning, derived line by line |
+| `REFERENCE.md` | Every view rendered to text — the program's complete contents as a document (regenerate: `--export-docs REFERENCE.md`) |
 | `state.json` | The complete solved state, machine-readable |
+| `charts/` | Six PNG graphs — the design rated against today's America (regenerate: `--charts`) |
 | `README.md` | This file |
 
 ## Why the numbers can be trusted

@@ -40,7 +40,7 @@ before it needs it. Where each lives in this charter:
 5. **The watchers** — the funded Fourth Branch, five guard layers
    multiplying to 1.35% residual capture risk, the martial exemption
    closed. (§II, §Guards, §Martial)
-6. **The share** — 15% public stake + universal share: $825B/yr of
+6. **The share** — 15% public stake + universal share: $412.5B/yr of
    dividends; $754.7B/yr to the Treasury retires the debt by year 30.
    (§Sovereign, §Debt)
 
@@ -64,7 +64,7 @@ ledger:
 | Security — count that cannot name | $9.1B/yr; dossier 2.52% | verified vote, anonymous voter |
 | Fairness — reprisal bounded at harm | $36.1B/yr | an eye for an eye, never more |
 | Perfection — maps, succession, learning | $12.5B/yr | honest tallies on honest maps |
-| Sovereign share — the public as owner | $825B/yr dividends + $36.8B/yr deterred | a share of what it charters |
+| Sovereign share — the public as owner | $412.5B/yr dividends + $36.8B/yr deterred | a share of what it charters |
 | Legacy — force + posterity bounded | $74.5B/yr | no wars of choice; the unborn get a ledger |
 | Martial bound — aggravated reprimand | uplift derived | emergencies expire in 7 days |
 | Sovereignty — the authority ledger | the run voids at breach | the servant never outranks the served |
@@ -77,6 +77,185 @@ trade-war argument of §I: a household priced out of refusal downtrades
 (0.231 baseline); restore refusal and the demand the nation trades on
 re-hardens (0.048) — prosperity measured in demand quality, not just
 dollars moved.
+
+### ON MONEY — What It Is, and What the Model Prices Instead
+
+**What money is.** Money is a claim on other people's production —
+nothing more, and that is everything. Hold a dollar and you hold an
+IOU against the nation's hours, its bread, its care. What the claim
+*buys* is real; the claim itself is paper. This is why the model's
+accounting basis is **real resources, not nominal dollars**: imposed
+hours priced at the wage that could have sold them, the needs basket
+priced at what it costs to produce, the wedge measured as
+price-minus-cost. Count the production, never the paper.
+
+**What gives it validity.** A claim is only as good as its refusal
+mechanism. Gold-backed, the claim could be refused into metal — the
+holder could demand the real thing. Unbacked, refusal is closed: the
+claim circulates because tax obligations are denominated in it, legal
+tender compels its acceptance, and the issuing state's strength defends
+the zone it is spent in. Validity-by-refusal became
+validity-by-enforcement. This charter does not moralize the difference;
+it *prices* it — a claim that cannot be refused is leverage, and
+leverage is measured, never assumed.
+
+**Where it comes from.** Claims are issued against debt — created
+when credit is extended, retired when principal is repaid. The
+arithmetic the design respects: if $100 exists and $115 is owed, the
+$15 gap does not exist as claims; it is settled by recirculating the
+same dollars (velocity) or by issuing new ones. Either way, a dollar
+cycled through the same debt twice **settles a claim and produces
+nothing twice.** The model never counts a recycled claim as new
+value — the Debt Ledger retires principal with recovered *production*.
+
+**Cash flow is not economic health.** A service a person once did for
+themselves, now rented back for money, adds to GDP and subtracts from
+wealth. The household that grows, repairs, and reuses registers as
+poorer on the flow while being richer on the substance. So the model
+books **self-provision relief as a recovery channel — $181.4B/yr** —
+and the autonomy program (tool libraries, extension services) exists
+to make needing less money a gain, not a data error. Self-dependence
+is not poverty; it is the one prosperity no claim can devalue.
+
+**Dependence is the mechanism.** In a money economy the only way to
+earn is a job for another — fair enough *if* refusal is possible. When
+needs are priced past refusal, it is not employment, it is a levy on
+survival: the week or two of every month worked only to deserve the
+house. That is the submission index measured literally — 0.73 of the
+basket priced where refusal cannot reach. The floor's answer is not
+cash but **decoupling survival from money-dependence**: needs at cost,
+so the labor market that ran on the impossibility of refusal must
+price honestly for the first time.
+
+**Inflation is a dilution of claims**, not a creation of production —
+more required because each unit claims less. It functions as the tax
+nobody passes and everybody pays, falling hardest on the people whose
+savings are their only claims. The design's counter is accounting in
+real terms: the reports price hours and baskets, which inflation
+cannot dilute.
+
+**Who the losses land on.** In a claims economy, losses flow downhill
+to whoever cannot refuse — the consumer paying the consumerist wedge,
+the worker without walk-away power, the saver watching claims dilute.
+The model measures this directly: the wedge is *precisely* the bill
+presented to the refusal-less.
+
+**The design's position, stated once:** the only thing that was ever
+worth anything is what people *do*. So the republic it produces prices
+the doing — hours, baskets, production — makes citizens shareholders
+($412.5B/yr of dividends), keeps the servant below the served, and
+treats the corporation-account America runs as the wrong ledger. The
+republic is a household; the household keeps its books in what is real.
+
+**How the current behavior on money negates that progress.** Once the
+claim is mistaken for the production, every signal that steers the
+economy points at the claim — and production, the only thing with
+value, is what gets left out. Six warps, each one the model measures:
+
+1. **Flow celebrated, substance ignored.** A meal cooked becomes a
+   meal purchased and GDP rises — "growth" that produced nothing.
+   Progress lives in what the claim is *spent on*; the current
+   accounting scores the claim itself, so movement masquerades as
+   production.
+2. **Claims outrun production.** Debt grows faster than output; the
+   arithmetic gap must close by diluting the claims (inflation — the
+   tax nobody passes) or breaking them (default — the loss nobody
+   chose). Either way the gap lands on the claims of whoever cannot
+   refuse.
+3. **Extraction priced as production.** The largest "gains" in the
+   current accounts are claim-transfers measured as if produced: the
+   $1.33T wedge is extraction booked as commerce; the $1.17T siphon is
+   rented attention booked as service; capture rent is power booked as
+   product. This model is the accounting that separates them — the
+   wedge counted once, in net, never in the conservative figure.
+4. **Compelled labor misallocated.** Labor compelled by unrefusable
+   claims services claims instead of producing value: **15.9 billion
+   hours a year** of imposed time produces nothing for the person who
+   did it — filing, queuing, re-filing. That is the economy burning its
+   one real input to feed its bookkeeping.
+5. **Stored claims punished.** Savings dilute, so spend now — the
+   consumerist false-need economy is not a taste, it is a rational
+   response to claims designed to rot, and the siphon is the machine
+   that harvests the compulsion it creates.
+6. **Claims cluster and filter.** Where claims concentrate, prices
+   rise past refusal — the town that becomes "too rich for people" is
+   not a place that got better; it is a filter: the refusal-less priced
+   out of where the claims pooled. Rent is the standing claim on a
+   need; priced above refusal it is indistinguishable from a debt.
+
+The one-line version: money is a scoreboard for what people do — and
+the current game rewards moving the score, not scoring. The design
+corrects at the accounting layer: claims booked as claims (transfers
+excluded from the conservative net), production priced in hours and
+baskets, refusal restored so no claim is unanswerable, and dividends
+paid out of real recovery — not printed claims against it.
+
+**On claims priced by claims — mined crypto and the ticker.** The
+claim-failure is clearest where the claim has no production under it
+at all.
+
+- **Mined crypto is a power bill denominated as an asset.** Mining
+  spends real production — electricity, chips, labor — to mint a
+  claim. That spend is sunk; it is not backing. The token's price is
+  set by what the next buyer pays for the claim, so a sale does not
+  recover electricity — it hands the seller's unpaid power bill to the
+  buyer, who now holds it. The market's whole capitalization is an
+  aggregate power bill nobody wants to absorb: a chain of claims
+  priced by the next claim, not by anything produced. (The power did
+  buy one real thing — the ledger's security, a service worth
+  something — but that service is priced far below the claims now
+  riding on it; the difference is pure claim-on-next-buyer.) And
+  scarcity does not rescue it: a scarce claim on nothing is still a
+  claim on nothing.
+- **The ticker works the same way, with better manners.** A share
+  bought on the secondary market pays the previous holder, not the
+  company — most "investment" never reaches production; it is claims
+  recycled between holders, priced by the next buyer. Only two
+  channels return a share to the production it claims: dividends, the
+  claim redeemed out of real output, and primary issuance, a new claim
+  that actually funds. Everything between is the power bill handed
+  along — the run-up is the same chain as the coin's, wearing a
+  production story.
+- **The model's discipline is the fix:** a claim redeemed out of
+  production is booked as gain; a claim recycled at a higher price is
+  booked as nothing. That is why the sovereign stake's face value is
+  *reported, never booked*, why transfers are cut from the
+  conservative net, and why the dividends are paid out of recovered
+  production — not claims printed against it.
+
+**How the ticker actually prices a share — the mechanics.** A company
+issues its shares once; that offering is the only moment a purchase
+funds production. From then on the share passes holder to holder, and
+its price is set *at the margin* — by the last small fraction of
+shares that traded. Multiply that marginal price by every share
+outstanding and you get the market cap: a bookkeeping extrapolation,
+not a sum anyone could collect — if every holder tried to redeem at
+once, the price collapses, because the sum was never there. So the
+"value" on a portfolio screen is the next buyer's willingness, sampled
+at the margin and projected onto every holder at once — a claim-chain
+in pure form: each holder paid the last holder and is repaid only if a
+next holder pays more. The one honest tie to reality is the redemption
+channel — dividends paid out of production, buybacks funded by it, or
+the credible prospect of either. That tie is real: a share is a
+fractional claim on future output. But its *price* floats on
+claim-demand, and the great bulk of volume is claims swapped between
+holders, never touching the factory floor.
+
+**And fiat itself is not the factor in success.** A nation prospers on
+what it can produce and whether its people can refuse — skills, tools,
+hours, trust, demand that reflects need rather than compulsion. Money
+is the accounting of that, never the cause. The proof is at the
+extremes: currencies die while the farms and machines still stand —
+the collapse is in the claims, not the fields; and no printer has ever
+produced a meal — if fiat were the factor, every treasury would be
+rich by issuing. What fiat actually does is denominate claims and let
+the issuer allocate them — seigniorage, debt, stimulus — which
+*allocates*; it does not produce. A stimulus check spends only as well
+as the production behind the claims it moves. So the design treats
+money as bookkeeping to keep honest, and puts the engine where the
+engine is: hours returned, the wedge closed, refusal restored,
+dividends paid out of what was recovered — the dollars are the
+receipt, not the prosperity.
 
 ---
 
@@ -1180,7 +1359,7 @@ capitalized, the count goes opaque, sunsets are removed, the Audit Branch is
 starved, the floor is unfunded, the siphon is licensed, the watchmen are
 unwatched, the martial exemption is assumed, the count binds names to
 answers, the security layer is removed, or the arithmetic does not
-close. `--selftest` verifies all **204** derivations including the
+close. `--selftest` verifies all **209** derivations including the
 optimizer checks, the debt payoff scenarios, the counter-corruption layers,
 the aggravated reprimand tier, the sovereign stake, the security doctrine,
 the downfalls counters, the siphon and autonomy programs, the China
@@ -1195,7 +1374,7 @@ clamped at 0.49 — below operating control). The design point itself is
 candidate zero — the search can never report worse than the configuration
 it was asked to improve — and a local-polish stage then walks
 each lever until nothing pays better. Best conservative net found:
-**$1.37T/yr** at freedom 0.88, with the stake priced at ~26% (the wedge is
+**$1.41T/yr** at freedom 0.88, with the stake priced at ~25% (the wedge is
 deliberately *not* counted in the objective, so the search cannot buy its
 headline with a transfer).
 
@@ -1203,7 +1382,7 @@ headline with a transfer).
 freedom floors — 0.80, 0.85, 0.90, 0.95 — then **bisects the gap** between
 the highest reachable floor and the lowest unreachable one, so the ceiling
 is located, not guessed. The measured cost curve: freedom up to 0.85 costs
-nothing ($1.38T/yr conservative); 0.90 costs **$572.6B/yr** more ($805.2B
+nothing ($1.46T/yr conservative); 0.90 costs **$603.3B/yr** more ($858.3B
 conservative) and is the last reachable point. Above **~0.90 no
 configuration exists** — even at the minimum payable share, needs-freedom
 cannot push the geometric mean further — and the frontier says so rather
@@ -1224,6 +1403,7 @@ python NewU.S..py --audit          # the honesty layer: RII + every finding
 python NewU.S..py --compare        # vs. the order we have, the PSS, AND China
 python NewU.S..py --china          # the China benchmark -- multitudes, measured
 python NewU.S..py --debt           # the national debt: three payoff scenarios
+python NewU.S..py --money          # the money ledger: the claim priced, the discipline proven
 python NewU.S..py --downfalls      # every prior failure mode, its live counter
 python NewU.S..py --guards         # counter-corruption: watching the watchmen
 python NewU.S..py --martial        # martial law: no immunity, aggravated reprimand
@@ -1283,7 +1463,7 @@ design lying.**
 
 | Asked for | The reason | The proof |
 |---|---|---|
-| A purely logical government | Every figure is derived from stated inputs; where intuition and arithmetic disagreed, the arithmetic won and the correction is marked [DERIVED] | `--selftest` — **204 checks**, all passing; a failed derivation fails the run |
+| A purely logical government | Every figure is derived from stated inputs; where intuition and arithmetic disagreed, the arithmetic won and the correction is marked [DERIVED] | `--selftest` — **209 checks**, all passing; a failed derivation fails the run |
 | Wastes of time are real; others pay the price | An unbooked cost is always maximized — imposed hours grow because they are free to impose | §V Time Ledger: 15.90B hr → **$540.6B** booked at median wage; `--no-time-budget` voids the run |
 | Downtrading out of need weakens the nation in a global trade war | A household whose needs are priced above refusal cuts everything else first — the demand a nation trades on degrades from the bottom | Downtrade index **0.231 → 0.048**; submission **0.73 → 0.49**; `--capital-needs` locks submission in and voids the run |
 | The disregardful know-nothings; bare burden | Reason-giving is a competence test that does not test party: a rule that cannot state its harm is a rule that cannot be defended | §III stated-reasons requirement: every rule carries its harm, stated and reviewable — the know-nothing is disarmed by the requirement, never by purge |
@@ -1296,10 +1476,10 @@ design lying.**
 | Outperform China by multitudes | Progress per person, booked against what it was bought with — an increment bought with liabilities is a transfer from the future | `--china`: **8.7×** per capita (5.5× conservative); China's net-of-debt is −$1.31T/yr, ours +$1.75T; freedom **7.7×** on the same components |
 | Stop the progressive siphoning that diminishes quality of life | Engineered compulsion is imposed time: kept-busy is the propaganda machine's domestic product — ignorance industrialized | §VA: only the compulsive share booked at leisure wage → **$1.17T/yr**; `--allow-siphon` voids the run; attention-freedom added as a freedom component |
 | Work for yourself at home; nullify the store-dependency flaw | A household that cannot produce any of its own basket must pay whatever is asked — refusal restored partially is still refusal | Autonomy program: $181.4B relief + $32.3B floor offset vs $12B cost — **pays for itself 2.7×**; `--no-autonomy` warns honestly rather than hiding the loss |
-| Optimize every aspect | Levers exist to be pulled: enforcement, margin cap, four recovery fractions, payable share, public-stake size — plus a polish stage that walks each until nothing pays | `--optimize`: **$1.37T/yr** conservative found at freedom 0.88; every lever live in the Monte Carlo too |
+| Optimize every aspect | Levers exist to be pulled: enforcement, margin cap, four recovery fractions, payable share, public-stake size — plus a polish stage that walks each until nothing pays | `--optimize`: **$1.41T/yr** conservative found at freedom 0.88; every lever live in the Monte Carlo too |
 | Counter the downfalls of all prior governments | Every prior form fell a specific way; each pillar exists because one of them did — and a counter that isn't live is a paragraph, not a defense | `--downfalls`: **21/21** failure modes countered at design point, each check evaluated on the solved state every run |
 | No authoritarian or martial-law immunity betraying citizens; extreme reprimand | The emergency exemption is history's worst betrayal channel — immunity assumed under coercive authority is how every fallen republic's worst chapter opened | `--martial`: reprimand tier prices treble (30% personal share, $75K cap, full bond forfeit, criminal referral, permanent office bar); `--martial-law` voids the run (MARTIAL-IMMUNITY); martial-freedom added as a freedom component (0.95 guarded / 0.15 assumed) |
-| A public stake the people control; democracy counted continuously | The captured charter is countered by ownership, not another regulation — a board seat the lobby cannot buy, voted by the count it cannot capture | `--sovereign`: charter stake 15% = $2.7T + **universal share 30% of all companies** = $16.5T held (reported, never booked) → **$412.5B/yr dividends** to Treasury + **$36.8B/yr** capture deterred; all seats cast by the Life Vote, clamped below operating control; `--no-life-vote` hands the seats to officials and the authority ratio slips; `--no-sovereign-equity` / `--no-universal-say` warn |
+| A public stake the people control; democracy counted continuously | The captured charter is countered by ownership, not another regulation — a board seat the lobby cannot buy, voted by the count it cannot capture | `--sovereign`: charter stake 15% = $2.7T + **universal share 30% of all companies** = $16.5T held (reported, never booked) → **$412.5B/yr dividends** to Treasury + **$36.8B/yr** rent deterred (charter $23.0B + say $13.8B); all seats cast by the Life Vote, clamped below operating control; `--no-life-vote` hands the seats to officials and the authority ratio slips; `--no-sovereign-equity` / `--no-universal-say` warn |
 | The state's authority never above the people's | The inversion is how every republic actually fell — delegated authority becoming owned authority | `--sovereignty`: a weighted authority ledger — count 28%, Life Vote 22%, sunset 18%, guards 12%, the share's count-cast votes 10%, secured tally 10% — **popular hold 100%, state 0%, ratio 0.00 < 1.00 required**; `--state-supremacy` voids; `--no-life-vote` slips the ratio to 0.62 and warns |
 | Balance wages fairly; justice as an eye for an eye, never more | A full-time wage that cannot clear the priced basket is a shorted worker; a reprisal priced past the harm is vengeance, and a court that eats its fines is a bench for harvest | `--fairness`: clearing wage **$16.21/hr** derived from the basket · wage theft **$30B/yr** returned · forfeitures **$3.2B/yr** back · fine-farming **$3.0B/yr** deterred · reprisal ratio **0.09 < 1.00**; `--beyond-the-eye` and `--fine-farming` void; `--no-wage-floor` warns |
 | The best government that will ever be created | The last channels closed: an honest tally of a rigged map is still rigged; an undrilled hand-off is the fall of Rome; a rule that never reports back is a guess made permanent; a late remedy is a denied one | `--perfection`: fair maps bounded at efficiency gap 0.08 → $5.2B/yr capture removed · succession resilience **94.6%** · learning loop $3.3B/yr · remedy bound 18 months $4.0B/yr; `--rigged-map` voids |
@@ -1745,7 +1925,7 @@ submission <0.50. The constraints do the protecting, not the objective.
 **The frontier.** Re-runs the optimizer at floors 0.80/0.85/0.90/0.95,
 then **bisects** (3 rounds) between the highest reachable floor and the
 lowest unreachable one — the ceiling is located, not guessed. Current
-measure: free to 0.85, $805.2B to hold 0.90, nothing exists above ~0.90.
+measure: free to 0.85, $858.3B to hold 0.90, nothing exists above ~0.90.
 
 **The Monte Carlo.** 10,000 runs; jitters **magnitudes**, never structure
 — a future without the reform is a voided run, not a low outcome: hours
@@ -1769,7 +1949,7 @@ interpolates baseline→reformed. Cumulative **+$8.69T** by year ten.
 **The sensitivity report.** Varies each input one at a time and ranks the
 swing — which assumptions actually matter, measured.
 
-**The selftest.** 204 derivations verified: every formula, every
+**The selftest.** 209 derivations verified: every formula, every
 conservation bound, every break-flag's audit behavior, every index, the
 optimizer's live levers, the frontier's ordering, all 21 downfall counters
 (at design point AND broken in broken configs), and the honest-booking
@@ -1783,6 +1963,7 @@ redesign costed · `--floor` the needs floor · `--time` the time ledger ·
 `--vote` the election stack · `--corps` the Corps Code · `--siphon`
 attention + autonomy · `--hybrid` the communal/liberal split + progress
 test · `--china` the China benchmark · `--debt` three payoff scenarios ·
+`--money` the money ledger, doctrine proven ·
 `--downfalls` the 21 counters · `--guards` watching the watchmen ·
 `--martial` the aggravated tier · `--sovereign` the public stake + Life
 Vote · `--sovereignty` the authority ledger · `--fairness` the measured
@@ -1792,8 +1973,8 @@ count · `--why` the plain-language case · `--glossary` every term plainly defi
 `--lifecycle` the decade · `--phases` adoption phases · `--optimize [N]`
 search · `--maximize` the prosperity ceiling · `--frontier` the freedom
 price curve · `--montecarlo [N]` uncertainty band · `--sensitivity` what
-matters · `--map` the machine map rendered live · `--selftest` all 204
-checks · `--export-json` the full state · `--all` everything, in order ·
+matters · `--map` the machine map rendered live · `--selftest` all 209
+checks · `--export-json` the full state · `--export-docs` every view, mirrored · `--charts` the design rated, drawn · `--all` everything, in order ·
 `--gui` the window of tabs alongside any report · `--no-gui` terminal
 only.
 

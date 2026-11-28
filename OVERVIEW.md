@@ -37,7 +37,7 @@ The design in this file makes five moves, each priced in the engine:
    officials bonded, claims reach a forum ($83.8B/yr).
 4. **Make power expire** — every rule sunsets unless it earns renewal;
    your say is verifiable and recallable.
-5. **Give people a stake** — public ownership paying **~$6,250/household**
+5. **Give people a stake** — public ownership paying **~$3,125/household**
    a year in dividends through the Treasury — priced, not promised.
 
 **Why it is better — side by side, not adjectives:**
@@ -114,7 +114,7 @@ needs it — and the loop closes on the citizen it started with.
 6. **The public is an owner, not a customer.** A required 15% public
    stake in the charter-critical enterprises (bounded below operating
    control — a shareholder, not a commissar) plus the universal share —
-   **$825B/yr of dividends through the Treasury, ~$6,250 per household** —
+   **$412.5B/yr of dividends through the Treasury, ~$3,125 per household** —
    votes following the Life Vote.
 
 ### How it prospers — the money loop, traced
@@ -130,8 +130,8 @@ needs it — and the loop closes on the citizen it started with.
         v
  $1.75T/yr net           ~$5,156/person ($1.11T on the conservative count)
         |
-        +---> $825B/yr dividends      back to households, ~$6,250 each
-        +---> $754.7B/yr to Treasury  retires the $36.4T debt by year 30
+        +---> $412.5B/yr dividends      back to households, ~$3,125 each
+        +---> $754.7B/yr to Treasury  retires the $36.2T debt by year 30
         +---> +$8.69T                 cumulative, first decade, simulated
 ```
 
@@ -152,7 +152,7 @@ bounded.
 | **Security** | Anonymous tally; verified open builds; cleared auditors; revolving-door cooling | **$9.1B/yr** deterred; dossier risk **2.52%** | The count verifies the vote — it cannot name the voter |
 | **Fairness** | Wage floor; the reprisal bounded at measured harm; fines revenue-neutral | **$36.1B/yr** | An eye for an eye — never more; no fine feeds the collector |
 | **Perfection** | Fair maps (efficiency gap ≤ 0.08); drilled devolution; the learning loop | **$12.5B/yr** | Honest tallies on honest maps; the order outlives its keeper |
-| **Sovereign share** | 15% public stake + universal share; votes follow the Life Vote | **$825B/yr** dividends + **$36.8B/yr** capture deterred | The public owns a share of what it charters |
+| **Sovereign share** | 15% public stake + universal share; votes follow the Life Vote | **$412.5B/yr** dividends + **$36.8B/yr** rent deterred (charter $23.0B + say $13.8B) | The public owns a share of what it charters |
 | **Legacy bounds** | Force bounded to defense; the intergenerational ledger | **$74.5B/yr** | No wars of choice; the unborn's drawdown is booked |
 | **Martial bound** | Aggravated reprimand tier; emergency powers expire in 7 days; habeas holds | uplift derived | The emergency that never ends gets an expiry |
 | **Sovereignty ledger** | The people's share of governing authority, measured every run | `--state-supremacy` **voids the run** | The servant may never hold more than the served |
@@ -181,6 +181,108 @@ bounded.
 Every mechanism above is a flag away from proving itself: run any
 `--break-flag` in the table below and the audit reports the loss it
 guards instead of hiding it.
+
+### On money — what the model prices, and what it does not
+
+Money is a **claim on other people's production**. Its validity does
+not come from the paper or the printer — it comes from whether the
+claim can be *refused*. A dollar backed by gold was a claim that could
+be refused into metal; a dollar backed by nothing is a claim that can
+only be enforced — by tax obligation, by legal tender, by the strength
+behind the issuing state. The model does not moralize the difference;
+it *prices* it: a claim that cannot be refused is leverage, and
+leverage is measured, not assumed.
+
+So the engine's accounting basis is **real resources, not nominal
+dollars**: hours booked at the wage that could have sold them ($540.6B
+of imposed time), the needs basket priced at what it costs to produce,
+the wedge measured as price-minus-cost — never "economic activity"
+counted as health. **Cash flow is not economic health.** A service a
+person once did for themselves, now rented back to them for money, adds
+to GDP and subtracts from wealth. The model counts it correctly:
+self-provision relief is a *recovery channel* ($181.4B/yr) and the
+autonomy program — tool libraries, extension services — exists so that
+needing less money makes a household richer, not a data error.
+
+**Debt is a claim on future production** — which is why the honest
+split matters: a dollar cycling through the same debt twice settles the
+claim but does not produce twice. The Debt Ledger retires principal
+with recovered production, priced; it does not pretend the recirculated
+dollar was new value.
+
+And the floor exists to **decouple survival from money-dependence**:
+the person whose needs are priced past refusal must take whatever work
+and whatever wage is offered — that is the "week or two of every month
+for nothing" made literal. Once the basket is at cost, refusing is
+possible again — and the labor market that runs on the impossibility of
+refusal has to price honestly for the first time. That is the design's
+answer to "a corporation, not a family": citizens made shareholders
+($412.5B/yr of dividends), the servant kept below the served, and a
+ledger that prices what people *do* — because what people do is the
+only thing that was ever worth anything.
+
+**How the current behavior on money negates that progress.** Once the
+claim is mistaken for the production, every signal that steers the
+economy points at the claim — and production, the only thing with
+value, is what gets left out:
+
+- **Flow celebrated, substance ignored** — a meal cooked becomes a meal
+  purchased and GDP rises: movement counted as production.
+- **Claims outrun production** — debt grows faster than output; the gap
+  closes by diluting claims (inflation) or breaking them (default), and
+  lands on whoever cannot refuse.
+- **Extraction priced as production** — the $1.33T wedge, the $1.17T
+  siphon, capture rent: claim-transfers booked as if produced. This
+  model is the accounting that separates them.
+- **Compelled labor misallocated** — 15.9B hours a year of imposed time
+  produces nothing for the person who did it; the economy burning its
+  one real input to feed its bookkeeping.
+- **Stored claims punished** — savings dilute, so spend now; the
+  false-need economy is a rational response to claims designed to rot.
+- **Claims cluster and filter** — prices where claims pooled rise past
+  refusal; the town "too rich for people" is not improved, it is a
+  filter for the refusal-less.
+
+The one-line version: money is a scoreboard for what people do — and
+the current game rewards moving the score, not scoring. The design
+corrects at the accounting layer: claims booked as claims, production
+priced in hours and baskets, refusal restored so no claim is
+unanswerable, dividends paid out of real recovery — not claims printed
+against it.
+
+The failure is clearest where the claim has no production under it at
+all. **Mined crypto is a power bill denominated as an asset:** the
+electricity is sunk, not backing, so a sale doesn't recover energy —
+it hands the seller's unpaid power bill to the buyer, and the whole
+market cap is an aggregate bill nobody wants to absorb. Scarcity
+doesn't rescue it: a scarce claim on nothing is still a claim on
+nothing. **The secondary market is the same shape with better
+manners** — a share bought pays the previous holder, not the company;
+only dividends and primary issuance return a claim to the production
+behind it. And the quoted price itself is set *at the margin*: the
+last small trade re-prices every share at once, so market cap — last
+price × shares — is an extrapolation nobody could collect; if all
+holders tried, the price collapses. The "value" on the screen is the
+next buyer's willingness sampled at the margin — a claim-chain, with
+the redemption channel (dividends, buybacks out of production) its one
+honest tie to the factory floor. Which is why the model books a claim
+redeemed out of production as gain and a claim recycled at a higher
+price as nothing — the stake's face value *reported, never booked*;
+the conservative net with the transfers cut out.
+
+**And fiat is not the factor in success.** A nation prospers on what
+it produces and whether its people can refuse — money is the
+accounting of that, never the cause: currencies die while the farms
+still stand, and no printer has ever produced a meal. Fiat denominates
+claims and lets the issuer allocate them — seigniorage, debt,
+stimulus; it allocates, it does not produce. The design keeps the
+engine where the engine is — hours returned, the wedge closed, refusal
+restored, dividends paid out of what was recovered. The dollars are
+the receipt, not the prosperity.
+
+*The full treatment — where claims come from, how debt closes, why
+self-dependence is the one prosperity no claim can devalue — is in
+`newgovernment.md` → "ON MONEY".*
 
 ---
 
@@ -275,7 +377,7 @@ is a falsifiable claim, so the model falsifies it:
 
 | | Prosperity Service State | **New U.S.** |
 |---|---|---|
-| Annual position | $76.5B/yr swing · LII 1.00 | **$1,670B/yr net** ($1,020B conservative) · RII 0.94 |
+| Annual position | $76.5B/yr swing · LII 1.00 | **$1,750B/yr net** ($1,110B conservative) · RII 0.94 |
 | Population touched | 1.2M sentenced residents | 340M citizens |
 | **Progress multiple** | the benchmark | **22.9×** |
 
@@ -319,14 +421,14 @@ enforcement, margin cap, the four recovery fractions, the floor's
 capture, clamped below operating control) (the lever that prices freedom directly: what a covered
 household still owes decides how much submission remains) — with a
 local-polish stage after the random sweep. Best conservative net found:
-**$1.37T/yr** at freedom 0.88. `--frontier` re-runs the search at rising
+**$1.41T/yr** at freedom 0.88. `--frontier` re-runs the search at rising
 freedom floors and then **bisects the cliff** between the highest reachable
 and lowest unreachable floor. The measured cost curve:
 
 | Freedom floor | Best conservative net |
 |---|---|
-| 0.80 / 0.85 | $1.38T/yr — freedom up to here costs nothing |
-| 0.90 | $805.2B/yr — last reachable |
+| 0.80 / 0.85 | $1.46T/yr — freedom up to here costs nothing |
+| 0.90 | $858.3B/yr — last reachable |
 | 0.907+ | **no configuration exists** |
 
 The reachable ceiling is **~0.90** — the ninth component lifted it: above it the geometric-mean Freedom
@@ -402,7 +504,7 @@ carry this refinement:
 | Republic Integrity Index | **0.94** |
 | Progress vs. Prosperity State | **22.9×** |
 | Monte Carlo pass rate | 100% · RII 0.93 · net p5/p95 $1.41T–$1.87T |
-| Optimizer best (8 levers + polish) | $1.37T/yr conservative at freedom 0.88 |
+| Optimizer best (8 levers + polish) | $1.41T/yr conservative at freedom 0.88 |
 | Freedom frontier ceiling | ~0.90 (bisection-located) — above it, no config exists |
 | Progress vs. China (per capita) | **8.7×** (conservative 5.5×) — theirs is debt-financed, ours is not |
 | Freedom vs. China | **7.7×** (0.86 vs 0.11, same components) |
@@ -436,7 +538,7 @@ reproducible builds (`--closed-count`), the source-fed ledgers
 — the channels re-open, and
 the audit says so rather than hiding the loss.
 Every figure above is reproducible from stated inputs —
-`python NewU.S..py --selftest` verifies all **204** derivations.
+`python NewU.S..py --selftest` verifies all **209** derivations.
 
 ---
 
@@ -463,8 +565,8 @@ it lying. The full audit trail lives in `newgovernment.md` §XII.
 | Pay off the national debt | `--debt` — Treasury capture $754.7B/yr, three scenarios | Ledger: **year 30** payoff · ≤60% GDP by **year 14** · capture-only honestly still-grows |
 | Counter-corruption protocols | `--guards` — five independent layers watching the watchmen | Residual capture risk **1.35%** (product, not sum); `--no-guards` voids |
 | Security measures countering more corruption | `--security` — anonymous tally, reproducible builds, source-fed ledgers, air-gap/paper, cleared auditors, cooled revolving door | Dossier risk **2.52%** · integrity resilience **98.74%** · `--dossier-tally` voids (count becomes the file) · deferred bribes $4.6B/yr + black-budget waste $4.5B/yr deterred · privacy-freedom = component #9 |
-| Optimize every aspect | Eight-lever search + polish; all levers jittered in Monte Carlo | **$1.37T/yr** conservative found at freedom 0.88 (stake priced at ~26%) |
-| Honesty over headline | Two nets printed always; residuals never absorbed | **204** selftest checks · **35** break-flags · MC 100% pass |
+| Optimize every aspect | Eight-lever search + polish; all levers jittered in Monte Carlo | **$1.41T/yr** conservative found at freedom 0.88 (stake priced at ~25%) |
+| Honesty over headline | Two nets printed always; residuals never absorbed | **209** selftest checks · **35** break-flags · MC 100% pass |
 
 ---
 
@@ -515,7 +617,7 @@ MACHINERY ── 8-lever optimizer (freedom floor 0.80 hard) · frontier
   ceiling ~0.90 · Monte Carlo 100% audit-pass · 10-year lifecycle
   (+$8.69T cumulative) · audit refuses to pass a lying run
   · ceiling search via --maximize
-  · 204 selftest derivations, all green
+  · 209 selftest derivations, all green
 ```
 
 Every number in that map is derived in the engine and explained in the
@@ -546,6 +648,7 @@ python NewU.S..py --hybrid         # democracy refined + the progress test
 python NewU.S..py --compare        # vs. the current order, the PSS, AND China
 python NewU.S..py --china          # the China benchmark -- multitudes, measured
 python NewU.S..py --debt           # the national debt: three payoff scenarios
+python NewU.S..py --money          # the money ledger: the claim priced, the discipline proven
 python NewU.S..py --downfalls      # every prior failure mode, its live counter
 python NewU.S..py --guards         # counter-corruption: watching the watchmen
 python NewU.S..py --martial        # martial law: no immunity, aggravated reprimand
@@ -566,8 +669,10 @@ python NewU.S..py --frontier       # what insisting on more freedom costs
 python NewU.S..py --montecarlo [N] # the uncertainty band (10,000 default)
 python NewU.S..py --sensitivity    # which assumptions actually matter
 python NewU.S..py --map            # the machine map, rendered live from the solved state
-python NewU.S..py --selftest       # all 204 derivations
+python NewU.S..py --selftest       # all 209 derivations
 python NewU.S..py --export-json PATH  # the full solved state, machine-readable
+python NewU.S..py --export-docs PATH  # every view rendered into one reference .md
+python NewU.S..py --charts         # the design vs today's America -- six PNG graphs
 python NewU.S..py --all            # everything, in order
 python NewU.S..py                  # no flags: terminal report + the window of tabs
 python NewU.S..py --gui            # force the window alongside any report
